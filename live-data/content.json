@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-28T11:50:35.291068+00:00",
+  "generatedAt": "2026-12-28T22:41:11.560187+00:00",
   "source": "resilient-rss+website+youtube-tabs+atom",
   "sourceStatus": {
     "websiteArchive": "fresh",
@@ -1391,10 +1391,19 @@
       "durationSeconds": 40
     },
     {
+      "id": "cElBXPIYpOA",
+      "title": "My Biggest Achievement in 2026? | S2 Ep49",
+      "published": "",
+      "thumbnail": "https://i.ytimg.com/vi/cElBXPIYpOA/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBD6qKE1NJM2T_36f2ZIWhVM8kbTA",
+      "url": "https://www.youtube.com/watch?v=cElBXPIYpOA",
+      "kind": "short",
+      "durationSeconds": 0
+    },
+    {
       "id": "K41wlNk4Nbw",
       "title": "We've Only Made Out ONCE?! | S2 Ep49",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/K41wlNk4Nbw/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAExNAoRTvv-RYMCYvUS-2stefBiw",
+      "thumbnail": "https://i.ytimg.com/vi/K41wlNk4Nbw/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCsxlJAtRg7N3iqNhXUu8bHX1J6Kw",
       "url": "https://www.youtube.com/watch?v=K41wlNk4Nbw",
       "kind": "short",
       "durationSeconds": 0
@@ -1403,7 +1412,7 @@
       "id": "Tf_uXzpQhG0",
       "title": "EW, Dabby STINKS | S2 Ep49",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/Tf_uXzpQhG0/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCPncc2UTSCCopwAEDTTfW9y7AUBQ",
+      "thumbnail": "https://i.ytimg.com/vi/Tf_uXzpQhG0/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCLQuj2dO8CT-YcW1cgR1ItH69IqA",
       "url": "https://www.youtube.com/watch?v=Tf_uXzpQhG0",
       "kind": "short",
       "durationSeconds": 0
@@ -1421,7 +1430,7 @@
       "id": "DmqAF_hbh2I",
       "title": "Santa Quit. I'm NOT Replacing Him! | S2 Ep48",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/DmqAF_hbh2I/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBTLHFGLRCq7WKzNw2rmvI_c9_zAQ",
+      "thumbnail": "https://i.ytimg.com/vi/DmqAF_hbh2I/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCH8Ysy6t4raCcR-dxKV2QLty_9pg",
       "url": "https://www.youtube.com/watch?v=DmqAF_hbh2I",
       "kind": "short",
       "durationSeconds": 0
@@ -1439,7 +1448,7 @@
       "id": "mIxuSI9nt7Y",
       "title": "Cancel the Podcast. I'm Hungry! | S2 Ep48",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/mIxuSI9nt7Y/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLApILRXLQ_2UByTkuJQ8FjyZqomNQ",
+      "thumbnail": "https://i.ytimg.com/vi/mIxuSI9nt7Y/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB7tvIvauabD-iZiEE5SK2vM5VI4Q",
       "url": "https://www.youtube.com/watch?v=mIxuSI9nt7Y",
       "kind": "short",
       "durationSeconds": 0
@@ -1457,7 +1466,7 @@
       "id": "q8iNFt6jtUw",
       "title": "I Wasn't Even THAT Drunk! | S2 Ep49",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/q8iNFt6jtUw/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBT-14X3z6dxGla1BES0ETZ4JDj6A",
+      "thumbnail": "https://i.ytimg.com/vi/q8iNFt6jtUw/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD3TSNId7eAERUoYYR6yd8XYuWQag",
       "url": "https://www.youtube.com/watch?v=q8iNFt6jtUw",
       "kind": "short",
       "durationSeconds": 0
@@ -1475,7 +1484,7 @@
       "id": "CaO0IKyveR4",
       "title": "The Answer Is… PURPLE?! | S2 Ep47",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/CaO0IKyveR4/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBFlB3_BidlLS_jpYG3UTBHztgrAA",
+      "thumbnail": "https://i.ytimg.com/vi/CaO0IKyveR4/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLATPkIM8LVOsvn6FiXsj1WoWuTYLA",
       "url": "https://www.youtube.com/watch?v=CaO0IKyveR4",
       "kind": "short",
       "durationSeconds": 0
@@ -1502,7 +1511,7 @@
       "id": "46P1LZxtjB8",
       "title": "It's a TENNIS BALL, Not a Bee! 😂 | S2 Ep47",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/46P1LZxtjB8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCvFQ4xZMRWByhXwxZ57YYSb_1Djw",
+      "thumbnail": "https://i.ytimg.com/vi/46P1LZxtjB8/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBowaq6C83g-Oyl9vhm-s_JnZFHqA",
       "url": "https://www.youtube.com/watch?v=46P1LZxtjB8",
       "kind": "short",
       "durationSeconds": 0
@@ -1511,7 +1520,7 @@
       "id": "OBirAg95yxU",
       "title": "The 404 Freeway Doesn't Exist! | S2 Ep47",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/OBirAg95yxU/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDLRxS2SmOw9OHeTGoCyD7RU27h-Q",
+      "thumbnail": "https://i.ytimg.com/vi/OBirAg95yxU/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD6fsYKluYDeu5LWkhtNN3kBe8mPg",
       "url": "https://www.youtube.com/watch?v=OBirAg95yxU",
       "kind": "short",
       "durationSeconds": 0
@@ -1520,7 +1529,7 @@
       "id": "wzkEmN5ZlG0",
       "title": "What's the Universe Serving This Week? 🔮 |S2 Ep47",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/es/vi/wzkEmN5ZlG0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCod3zM_wzKCaesql0Ee401Jb4-7w&usqp=CCE",
+      "thumbnail": "https://i.ytimg.com/vi/wzkEmN5ZlG0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD8vbI8J96fU9-cWU6tq9VA7YDVpA",
       "url": "https://www.youtube.com/watch?v=wzkEmN5ZlG0",
       "kind": "short",
       "durationSeconds": 0
@@ -1529,7 +1538,7 @@
       "id": "4Fsc7ny9xHQ",
       "title": "Daniel Didn't Know | S2 Ep46",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/4Fsc7ny9xHQ/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDpDPSbnofM5G87wIURdV5e_khlKQ",
+      "thumbnail": "https://i.ytimg.com/vi/4Fsc7ny9xHQ/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDlZaZdwa8xqYRXJ7VTpYhHvgUXUg",
       "url": "https://www.youtube.com/watch?v=4Fsc7ny9xHQ",
       "kind": "short",
       "durationSeconds": 0
@@ -1538,7 +1547,7 @@
       "id": "4vGk8DrMKAo",
       "title": "NEVER Tell Him a Secret! 😂 | S2 Ep46",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/4vGk8DrMKAo/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBQmcrPlMoSHq86C0r1rUwBLwfXdQ",
+      "thumbnail": "https://i.ytimg.com/vi/4vGk8DrMKAo/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBXcFTlrxa7lTVpCNvJV1uJitYZbQ",
       "url": "https://www.youtube.com/watch?v=4vGk8DrMKAo",
       "kind": "short",
       "durationSeconds": 0
@@ -1547,7 +1556,7 @@
       "id": "uL_3o2oPmRY",
       "title": "Human or Dog Poop?! | S2 Ep46",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/uL_3o2oPmRY/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBP9C-VZk87p4Q4ts_vKlDPi9NKxw",
+      "thumbnail": "https://i.ytimg.com/vi/uL_3o2oPmRY/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCgpQ1LdR8VxOO1NeqYPui1u1myow",
       "url": "https://www.youtube.com/watch?v=uL_3o2oPmRY",
       "kind": "short",
       "durationSeconds": 0
@@ -1565,7 +1574,7 @@
       "id": "GDX3AWHsdRo",
       "title": "What Is December Bringing Us?! 🔮 | S2 Ep46",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/es/vi/GDX3AWHsdRo/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCqWiFe734AuRljycMKutLM3onZUQ&usqp=CCE",
+      "thumbnail": "https://i.ytimg.com/vi/GDX3AWHsdRo/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCwhq96uaN512X3mz0COEccq51b2w",
       "url": "https://www.youtube.com/watch?v=GDX3AWHsdRo",
       "kind": "short",
       "durationSeconds": 0
@@ -1574,7 +1583,7 @@
       "id": "QRNI6tS_35Y",
       "title": "Free House Cleaning… BUT?! | S2 Ep45",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/QRNI6tS_35Y/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCYN4ktEFoZb54_AcnRihB6Izjdmw",
+      "thumbnail": "https://i.ytimg.com/vi/QRNI6tS_35Y/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBWh5AQA7FNDDLG9hecMHULKh7Wcg",
       "url": "https://www.youtube.com/watch?v=QRNI6tS_35Y",
       "kind": "short",
       "durationSeconds": 0
@@ -1583,7 +1592,7 @@
       "id": "xQVsRJK093E",
       "title": "Window Shopping at 4 AM?! 💀 | S2 Ep45",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/xQVsRJK093E/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBFSjWoBC8N0ZjRelB5_nm6Q7M6_g",
+      "thumbnail": "https://i.ytimg.com/vi/xQVsRJK093E/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBms85fz0UFDIicXH7mZjhlqo6Aew",
       "url": "https://www.youtube.com/watch?v=xQVsRJK093E",
       "kind": "short",
       "durationSeconds": 0
@@ -1601,7 +1610,7 @@
       "id": "NExK28WGaCY",
       "title": "What Is the Universe Up to Now? 🔮 | S2 Ep45",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/NExK28WGaCY/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAMFBBBXPX00XtBIvmKpWrFX4AQyA",
+      "thumbnail": "https://i.ytimg.com/vi/NExK28WGaCY/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCN5ahLzM3hhpXbiyqYlLzWI8yY-g",
       "url": "https://www.youtube.com/watch?v=NExK28WGaCY",
       "kind": "short",
       "durationSeconds": 0
@@ -1619,7 +1628,7 @@
       "id": "snJcQTqxc9k",
       "title": "He Said BACK UP on the Freeway?! | S2 Ep44",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/snJcQTqxc9k/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBjlLiYmgxeqnzrvS6p6wt2BMAvNg",
+      "thumbnail": "https://i.ytimg.com/vi/snJcQTqxc9k/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBgfK7fuHQvBJLdvmDTCj2rsEJp3Q",
       "url": "https://www.youtube.com/watch?v=snJcQTqxc9k",
       "kind": "short",
       "durationSeconds": 0
@@ -1628,7 +1637,7 @@
       "id": "Tc4s9k8ExiI",
       "title": "A Baby Catfish STUNG Me?! | S2 Ep44",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/Tc4s9k8ExiI/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAMHjqaa9iZOvgHrp0wqLjq5jezJQ",
+      "thumbnail": "https://i.ytimg.com/vi/Tc4s9k8ExiI/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAX87vSPWkhXhLXFBEngRVWvdopDg",
       "url": "https://www.youtube.com/watch?v=Tc4s9k8ExiI",
       "kind": "short",
       "durationSeconds": 0
@@ -1637,7 +1646,7 @@
       "id": "58Ojol-Vz4U",
       "title": "The Light Turned Off by Itself?! | S2 Ep44",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/58Ojol-Vz4U/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDaNVv9kHKvZox_knIk3OfnWD-ReA",
+      "thumbnail": "https://i.ytimg.com/vi/58Ojol-Vz4U/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD76MHDVy3nWkvQ52GZF7elQH09oQ",
       "url": "https://www.youtube.com/watch?v=58Ojol-Vz4U",
       "kind": "short",
       "durationSeconds": 0
@@ -1664,7 +1673,7 @@
       "id": "NCRZ_3luYg4",
       "title": "One Baby, Please! Is OUT! 👶🌈 | S2 Ep42",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/NCRZ_3luYg4/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAAElUq0H9a_-OgGHDRquIeYr7x4g",
+      "thumbnail": "https://i.ytimg.com/vi/NCRZ_3luYg4/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCuzpUlk8kt-BsYjSKVvn3nWB-_0w",
       "url": "https://www.youtube.com/watch?v=NCRZ_3luYg4",
       "kind": "short",
       "durationSeconds": 0
@@ -1691,7 +1700,7 @@
       "id": "IVfOsODAmM8",
       "title": "Trapped With His Own Farts?! | S2 Ep43",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/IVfOsODAmM8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDDy456Ljgvp7ewVYOlwyN9jDLcKw",
+      "thumbnail": "https://i.ytimg.com/vi/IVfOsODAmM8/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDrXLy4meS3-93WAMakKIspK49lOg",
       "url": "https://www.youtube.com/watch?v=IVfOsODAmM8",
       "kind": "short",
       "durationSeconds": 0
@@ -1718,7 +1727,7 @@
       "id": "vMB535-BafM",
       "title": "Stop Overthinking Happiness | S2 Ep43",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/es/vi/vMB535-BafM/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAAkP3sUzR-HEyIL7S8v5VL-tg_QA&usqp=CCE",
+      "thumbnail": "https://i.ytimg.com/vi/vMB535-BafM/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBRvkwyWhvYzcSmbtA1rJoXZosrNg",
       "url": "https://www.youtube.com/watch?v=vMB535-BafM",
       "kind": "short",
       "durationSeconds": 0
@@ -1727,7 +1736,7 @@
       "id": "wBhpRQQrdo8",
       "title": "Spam calls?! Do this! | S2 Ep42",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/wBhpRQQrdo8/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC20krsBFluOKuplRKP7HEx6hmYiA",
+      "thumbnail": "https://i.ytimg.com/vi/wBhpRQQrdo8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBZGOUQ8-9BlheU7f7aGYSz3GYmjg",
       "url": "https://www.youtube.com/watch?v=wBhpRQQrdo8",
       "kind": "short",
       "durationSeconds": 0
@@ -1736,7 +1745,7 @@
       "id": "RdTlCswmeU0",
       "title": "Amuse-Bouche or Booze Cruise?! | S2 Ep42",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/RdTlCswmeU0/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB_iM-L83L1rdi4S4yA_1TtmCT3ZA",
+      "thumbnail": "https://i.ytimg.com/vi/RdTlCswmeU0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDshG9guG2Qt_FB7PArKc76zxYQLQ",
       "url": "https://www.youtube.com/watch?v=RdTlCswmeU0",
       "kind": "short",
       "durationSeconds": 0
@@ -1754,7 +1763,7 @@
       "id": "ogshuiJLdIg",
       "title": "Mortgage Points?! | S2 Ep42",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/ogshuiJLdIg/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBtDYCYqaQjE1BOwA6WmkcAm-JJZg",
+      "thumbnail": "https://i.ytimg.com/vi/ogshuiJLdIg/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAmCFzgyLbTHSYmsG4aolS10btFvA",
       "url": "https://www.youtube.com/watch?v=ogshuiJLdIg",
       "kind": "short",
       "durationSeconds": 0
@@ -1781,7 +1790,7 @@
       "id": "lEp_mgCuyZE",
       "title": "Starbucks During the Apocalypse?! | S2 Ep41",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/lEp_mgCuyZE/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD1PcU1ZRaAzeplxQTZv-x5AhkRQA",
+      "thumbnail": "https://i.ytimg.com/vi/lEp_mgCuyZE/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDfLPMT4kEja4lxLrZci5Qu43w-_A",
       "url": "https://www.youtube.com/watch?v=lEp_mgCuyZE",
       "kind": "short",
       "durationSeconds": 0
@@ -1790,7 +1799,7 @@
       "id": "HM2XZAVWVPQ",
       "title": "Never Touch an Ouija Board?! | S2 Ep41",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/HM2XZAVWVPQ/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAK6UDp8Q64Cc8M4KdZbHRsRO_ddA",
+      "thumbnail": "https://i.ytimg.com/vi/HM2XZAVWVPQ/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD1D-yfLc_QpuiTEIRVUKCBQkE2tA",
       "url": "https://www.youtube.com/watch?v=HM2XZAVWVPQ",
       "kind": "short",
       "durationSeconds": 0
@@ -1799,7 +1808,7 @@
       "id": "2J_zFzcvVrg",
       "title": "A Shadow in the Mirror?! | S2 Ep41",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/2J_zFzcvVrg/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLA37_3t5sQExO2ED6dK_XvH_DXq6A",
+      "thumbnail": "https://i.ytimg.com/vi/2J_zFzcvVrg/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCJ_CVtTJ-gDi20W6EaAv6YCuCG_Q",
       "url": "https://www.youtube.com/watch?v=2J_zFzcvVrg",
       "kind": "short",
       "durationSeconds": 0
@@ -1817,7 +1826,7 @@
       "id": "hgk5uk2A3z4",
       "title": "Who Dies First?! | S2 Ep41",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/hgk5uk2A3z4/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB_8r4gSiwA1frlIw_LxlwD8X0VRw",
+      "thumbnail": "https://i.ytimg.com/vi/hgk5uk2A3z4/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDnZ_lgZgJBU1F3WgKP21dwNeXuMQ",
       "url": "https://www.youtube.com/watch?v=hgk5uk2A3z4",
       "kind": "short",
       "durationSeconds": 0
@@ -1916,7 +1925,7 @@
       "id": "-XaoQcu7HFI",
       "title": "SEE-THROUGH COKE?!  | S2 Ep39",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/es/vi/-XaoQcu7HFI/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLA_Qbn07SqehEE9_9xnT2-mPAknUQ&usqp=CCE",
+      "thumbnail": "https://i.ytimg.com/vi/-XaoQcu7HFI/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBe81eGWPZD0qdhCq-LAHLJinPvMw",
       "url": "https://www.youtube.com/watch?v=-XaoQcu7HFI",
       "kind": "short",
       "durationSeconds": 0
@@ -1943,7 +1952,7 @@
       "id": "MhIabM7ebpw",
       "title": "20 Years of Vomit?! 🤮 | S2 Ep38",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/MhIabM7ebpw/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCBR5HMKEsPA0ABO9wUGv1ZP-razg",
+      "thumbnail": "https://i.ytimg.com/vi/MhIabM7ebpw/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC7LmnyPXuzaeSSbXNAWqwlq8s-lw",
       "url": "https://www.youtube.com/watch?v=MhIabM7ebpw",
       "kind": "short",
       "durationSeconds": 0
@@ -2051,17 +2060,8 @@
       "id": "QYAOalW4sM0",
       "title": "Never Seen The Truman Show?! 💀 | S2 Ep36",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/es/vi/QYAOalW4sM0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCoHluJ7Hebdbje0HJ-nqUUM3Abhg&usqp=CCE",
+      "thumbnail": "https://i.ytimg.com/vi/QYAOalW4sM0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBeqC6vMFzTR0zI2-M2rxK96z0nBQ",
       "url": "https://www.youtube.com/watch?v=QYAOalW4sM0",
-      "kind": "short",
-      "durationSeconds": 0
-    },
-    {
-      "id": "LkYpCDvm9sc",
-      "title": "Meat Boy Has Evolved 🥩😂 | S2 Ep36",
-      "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/LkYpCDvm9sc/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCgRJV8QS_CuTbWzD56oM4kSAgcaA",
-      "url": "https://www.youtube.com/watch?v=LkYpCDvm9sc",
       "kind": "short",
       "durationSeconds": 0
     }
