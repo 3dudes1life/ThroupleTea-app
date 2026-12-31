@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-31T15:26:45.382126+00:00",
+  "generatedAt": "2026-12-31T21:56:29.747658+00:00",
   "source": "resilient-rss+website+youtube-tabs+atom",
   "sourceStatus": {
     "websiteArchive": "fresh",
@@ -866,15 +866,6 @@
   ],
   "videos": [
     {
-      "id": "aGWdxtP1SZg",
-      "title": "New Year, Same Crazy B*tches… F*ck Your Resolutions | S3 Ep1",
-      "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/aGWdxtP1SZg/hq720.jpg?sqp=-oaymwE2CNAFEJQDSFXyq4qpAygIARUAAIhCGAFwAcABBvABAfgB_g6AArgIigIMCAAQARhyIFkoKjAP&rs=AOn4CLD-DWFtXhdN-Oz42Kgt1dw09siMJA",
-      "url": "https://www.youtube.com/watch?v=aGWdxtP1SZg",
-      "kind": "episode",
-      "durationSeconds": 5524
-    },
-    {
       "id": "PP-NwUU9Veg",
       "title": "Merry Christmas!! Naughty, Nice & Fighting for the Crown | S2 Ep49",
       "published": "",
@@ -1418,7 +1409,7 @@
       "id": "77XeOhHflz8",
       "title": "Excuse Me, It's a MEN'S Crown! | S2 Ep49",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/77XeOhHflz8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB6EgaYKj0ivDYRDUptCxjTtdnn6A",
+      "thumbnail": "https://i.ytimg.com/vi/77XeOhHflz8/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBRQUsU5li6_RP9I-GSbQvUk_glaw",
       "url": "https://www.youtube.com/watch?v=77XeOhHflz8",
       "kind": "short",
       "durationSeconds": 0
@@ -1436,7 +1427,7 @@
       "id": "cElBXPIYpOA",
       "title": "My Biggest Achievement in 2026? | S2 Ep49",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/cElBXPIYpOA/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAbbo7SKhrVJfG2zUhtVWnHBBwhLg",
+      "thumbnail": "https://i.ytimg.com/vi/cElBXPIYpOA/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBpDf1UrrIOXh0asZvgNXj0-OCrhw",
       "url": "https://www.youtube.com/watch?v=cElBXPIYpOA",
       "kind": "short",
       "durationSeconds": 0
@@ -1454,7 +1445,7 @@
       "id": "Tf_uXzpQhG0",
       "title": "EW, Dabby STINKS | S2 Ep49",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/Tf_uXzpQhG0/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCRi3KLs40QqWDS4byB0wcQ6RJ-0w",
+      "thumbnail": "https://i.ytimg.com/vi/Tf_uXzpQhG0/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCPncc2UTSCCopwAEDTTfW9y7AUBQ",
       "url": "https://www.youtube.com/watch?v=Tf_uXzpQhG0",
       "kind": "short",
       "durationSeconds": 0
@@ -1472,7 +1463,7 @@
       "id": "DmqAF_hbh2I",
       "title": "Santa Quit. I'm NOT Replacing Him! | S2 Ep48",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/DmqAF_hbh2I/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBTLHFGLRCq7WKzNw2rmvI_c9_zAQ",
+      "thumbnail": "https://i.ytimg.com/vi/DmqAF_hbh2I/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCk5YF0FH0WjyNtJY1wA-UR35QnSQ",
       "url": "https://www.youtube.com/watch?v=DmqAF_hbh2I",
       "kind": "short",
       "durationSeconds": 0
@@ -1517,7 +1508,7 @@
       "id": "MVdh1qjizms",
       "title": "What's Your Christmas Week Energy? | S2 Ep48",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/MVdh1qjizms/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBCK-KCA6BYSWg2UDlqZoWluxujiA",
+      "thumbnail": "https://i.ytimg.com/vi/MVdh1qjizms/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCP3prMtyLkNOoNw2zp0vDqqR5OaQ",
       "url": "https://www.youtube.com/watch?v=MVdh1qjizms",
       "kind": "short",
       "durationSeconds": 0
@@ -1526,7 +1517,7 @@
       "id": "CaO0IKyveR4",
       "title": "The Answer Is… PURPLE?! | S2 Ep47",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/CaO0IKyveR4/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLATPkIM8LVOsvn6FiXsj1WoWuTYLA",
+      "thumbnail": "https://i.ytimg.com/vi/CaO0IKyveR4/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAWqaYN8yag7dRTEBGEyv0b14MYEQ",
       "url": "https://www.youtube.com/watch?v=CaO0IKyveR4",
       "kind": "short",
       "durationSeconds": 0
@@ -1562,7 +1553,7 @@
       "id": "OBirAg95yxU",
       "title": "The 404 Freeway Doesn't Exist! | S2 Ep47",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/OBirAg95yxU/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD6fsYKluYDeu5LWkhtNN3kBe8mPg",
+      "thumbnail": "https://i.ytimg.com/vi/OBirAg95yxU/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDLRxS2SmOw9OHeTGoCyD7RU27h-Q",
       "url": "https://www.youtube.com/watch?v=OBirAg95yxU",
       "kind": "short",
       "durationSeconds": 0
@@ -1616,7 +1607,7 @@
       "id": "GDX3AWHsdRo",
       "title": "What Is December Bringing Us?! 🔮 | S2 Ep46",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/GDX3AWHsdRo/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCwhq96uaN512X3mz0COEccq51b2w",
+      "thumbnail": "https://i.ytimg.com/vi/GDX3AWHsdRo/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBdZVCKewM7gD4p8EgCv6WkTqbxBA",
       "url": "https://www.youtube.com/watch?v=GDX3AWHsdRo",
       "kind": "short",
       "durationSeconds": 0
@@ -1940,7 +1931,7 @@
       "id": "0ogOkhzWYek",
       "title": "Panties or a Thong?!  | S2 Ep39",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/0ogOkhzWYek/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLAYvgd1NYYHT-ilGdgaZ7_F-nFSOA",
+      "thumbnail": "https://i.ytimg.com/vi/0ogOkhzWYek/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBmKNqE8TSrrhH80FVTU8V2TGlUYA",
       "url": "https://www.youtube.com/watch?v=0ogOkhzWYek",
       "kind": "short",
       "durationSeconds": 0
@@ -1994,7 +1985,7 @@
       "id": "MhIabM7ebpw",
       "title": "20 Years of Vomit?! 🤮 | S2 Ep38",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/MhIabM7ebpw/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC_I7Q0pD_8K0hyiqdMjT6pvQcB2g",
+      "thumbnail": "https://i.ytimg.com/vi/MhIabM7ebpw/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCBR5HMKEsPA0ABO9wUGv1ZP-razg",
       "url": "https://www.youtube.com/watch?v=MhIabM7ebpw",
       "kind": "short",
       "durationSeconds": 0
@@ -2084,7 +2075,7 @@
       "id": "kwOoSZKr2C8",
       "title": "Four Relationships?! 😳 | S2 Ep37",
       "published": "",
-      "thumbnail": "https://i.ytimg.com/vi/kwOoSZKr2C8/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCjARMNomxgxr6iBv9wM8Srj6-BQw",
+      "thumbnail": "https://i.ytimg.com/vi/kwOoSZKr2C8/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB4MjVY7bO3VknCqlL5bfO07MSZZg",
       "url": "https://www.youtube.com/watch?v=kwOoSZKr2C8",
       "kind": "short",
       "durationSeconds": 0
